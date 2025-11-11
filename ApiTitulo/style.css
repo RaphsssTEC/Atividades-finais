@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 20px;
+  }
+  
+  h1 {
+    font-size: 1.5em;
+  }
+  
+  input, button {
+    font-size: 1em;
+    padding: 6px;
+    margin-right: 8px;
+  }
+  
+  #titulo-resultado {
+    margin-top: 20px;
+    font-weight: bold;
+  }
+  
